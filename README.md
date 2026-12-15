@@ -20,6 +20,8 @@ Version 2.0 is a full rewrite, and it's coming to Android too.
 - **No ads.** Every feature is free; optional skin packs change the look and are our own art
 - **6 languages**: English, Deutsch, Español, Français, 日本語, Português (Brasil)
 
+See the full [2.0 release notes](RELEASE_NOTES.md).
+
 ### Supported games
 
 | Game | What it tracks |
