@@ -47,7 +47,7 @@ See the full [2.0 release notes](RELEASE_NOTES.md), and what's next on the [road
 
 ## Support
 
-Found a bug or have an idea? [Open an issue](https://github.com/ExecJon/table-tourney/issues). A quick note is plenty.
+Found a bug or have an idea? [Open an issue](https://github.com/ExecJon/table-tourney/issues) or email [TableTourney@outlook.com](mailto:TableTourney@outlook.com). A quick note is plenty.
 
 ## Privacy
 
