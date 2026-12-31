@@ -3,6 +3,7 @@
 **Made for game night.** Table Tourney is a life counter and tournament tracker for trading card games. It keeps score at your table, so you can keep your eyes on the game.
 
 [![Download on the App Store](https://img.shields.io/badge/Download_on_the-App_Store-black?style=for-the-badge&logo=apple)](https://apps.apple.com/app/id6760344562)
+[![Get it on Google Play](https://img.shields.io/badge/Get_it_on-Google_Play-black?style=for-the-badge&logo=googleplay)](https://play.google.com/store/apps/details?id=com.harderproductions.tabletourney)
 
 Website: [table-tourney.web.app](https://table-tourney.web.app/)
 
@@ -10,7 +11,7 @@ Website: [table-tourney.web.app](https://table-tourney.web.app/)
 
 ## Table Tourney 2.0
 
-Version 2.0 is a full rewrite, and it's coming to Android too.
+Version 2.0 is a full rewrite, now on iPhone, iPad and Android.
 
 - **Sports-style scorecards** for up to 4 players, each facing its seat around the table
 - **Brackets, round robins and game night sessions**, all free
@@ -40,8 +41,8 @@ See the full [2.0 release notes](RELEASE_NOTES.md), and what's next on the [road
 
 ## Platforms
 
-- **iOS:** available on the App Store
-- **Android:** in closed testing on Google Play. Want to help test? [Request an invite](https://github.com/ExecJon/table-tourney/issues/new?title=Closed%20Android%20Alpha%20request&body=I%27d%20like%20to%20join%20the%20closed%20Android%20Alpha.%0A%0ADevice%20model%3A%20%0AAndroid%20version%3A%20) with your phone model and Android version.
+- **iOS:** available on the [App Store](https://apps.apple.com/app/id6760344562)
+- **Android:** available on [Google Play](https://play.google.com/store/apps/details?id=com.harderproductions.tabletourney)
 
 ---
 
